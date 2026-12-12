@@ -19,7 +19,7 @@ repos:
         additional_dependencies: [json5==0.9.14]
         args: ["--verbose"]
   - repo: https://github.com/AleksaC/hadolint-py
-    rev: v2.15.1
+    rev: v2.16.1
     hooks:
       - id: hadolint
         name: Check Dockerfiles with hadolint
