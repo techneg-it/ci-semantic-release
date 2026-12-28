@@ -24,13 +24,13 @@ SHELL ["/bin/bash", "-x", "-o", "pipefail", "-c"]
 ARG DEBIAN_FRONTEND=noninteractive
 
 # renovate: datasource=npm depName=semantic-release
-ARG SEM_REL_VERSION=25.0.9
+ARG SEM_REL_VERSION=26.0.3
 # renovate: datasource=npm depName=@semantic-release/changelog
-ARG SR_CHLG_VERSION=7.0.0
+ARG SR_CHLG_VERSION=8.0.0
 # renovate: datasource=npm depName=@semantic-release/exec
-ARG SR_EXEC_VERSION=7.1.0
+ARG SR_EXEC_VERSION=8.0.1
 # renovate: datasource=npm depName=@semantic-release/git
-ARG SR_GIT_VERSION=11.0.1
+ARG SR_GIT_VERSION=12.0.0
 # renovate: datasource=npm depName=conventional-changelog-conventionalcommits
 ARG CC_CONV_COMMITS_VERSION=9.3.1
 
